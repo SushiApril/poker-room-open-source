@@ -1,0 +1,12 @@
+__pycache__/
+data/
+*.sqlite3*
+.git
+.env
+.env.*
+.fly
+*.db
+*.db-*
+*.pem
+*.key
+*.p12
